@@ -1,11 +1,11 @@
 # Built in matchers
 
 * [Equivalence:](#equivalence) 'eq' matcher
-* [Comparisons:](#comparisons) 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than' matchers
 * [Collection membership:](#include) 'include' matcher
 * [Collection size:](#size) 'be_empty', 'have_items' matchers
 * [Regex:](#match) 'match' matcher
 * [Expecting errors:](#error) 'raise_error' matcher
+* [Comparisons:](#comparisons) 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than', 'start_with', 'end_with' matchers
 
 ## <a name="equivalence"></a> Equivalence
 ```elixir
@@ -17,24 +17,6 @@ expect a_float, to:     eq(another)
                 within: delta
 expect a_float, to_not: eq(another)
                 within: delta
-```
-
-## <a name="comparisons"></a> Comparisons
-```elixir
-expect a_number, to:     be_less_than(another)
-expect a_number, to_not: be_less_than(another)
-```
-```elixir
-expect a_number, to:     be_less_or_equal_than(another)
-expect a_number, to_not: be_less_or_equal_than(another)
-```
-```elixir
-expect a_number, to:     be_greater_than(another)
-expect a_number, to_not: be_greater_than(another)
-```
-```elixir
-expect a_number, to:     be_greater_or_equal_than(another)
-expect a_number, to_not: be_greater_or_equal_than(another)
 ```
 ## <a name="include"></a> Collection membership
 ```elixir
@@ -83,4 +65,30 @@ expect a_string, to_not: match(regex)
 expect a_function, to:   raise_error(an_error)
 expect a_function, to:   raise_error(an_error)
                    with: a_message
+```
+
+## <a name="comparisons"></a> Comparisons
+```elixir
+expect a_number, to:     be_less_than(another)
+expect a_number, to_not: be_less_than(another)
+```
+```elixir
+expect a_number, to:     be_less_or_equal_than(another)
+expect a_number, to_not: be_less_or_equal_than(another)
+```
+```elixir
+expect a_number, to:     be_greater_than(another)
+expect a_number, to_not: be_greater_than(another)
+```
+```elixir
+expect a_number, to:     be_greater_or_equal_than(another)
+expect a_number, to_not: be_greater_or_equal_than(another)
+```
+```elixir
+expect a_string, to:     start_with(another)
+expect a_string, to_not: start_with(another)
+```
+```elixir
+expect a_string, to:     end_with(another)
+expect a_string, to_not: end_with(another)
 ```
