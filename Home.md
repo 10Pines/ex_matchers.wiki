@@ -1,6 +1,6 @@
 # Built in matchers
 
-* [Equivalence: 'eq' matcher](#equivalence)
+* [Equivalence:](#equivalence) 'eq' matcher
 * [Comparisons: 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than' matchers](#comparisons)
 * [Collection membership: 'include' matcher](#include)
 * [Collection size: 'be_empty', 'have_items' matchers](#size)
