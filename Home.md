@@ -9,13 +9,8 @@
 
 ## <a name="equivalence"></a> Equivalence
 ```elixir
-test "any value is equal to another" do
-  expect a_value, to: eq(another)
-end
-
-test "any value is not equal to another" do
-  expect a_value, to_not: eq(another)
-end
+expect a_value, to: eq(another)
+expect a_value, to_not: eq(another)
 ```
 ```elixir
 test "a float is equal to another within delta" do
