@@ -13,15 +13,10 @@ expect a_value, to: eq(another)
 expect a_value, to_not: eq(another)
 ```
 ```elixir
-test "a float is equal to another within delta" do
-  expect a_float, to:     eq(another)
-                  within: delta
-end
-
-test "a float is not equal to another within delta" do
-  expect a_value, to_not: eq(another)
-                  within: delta
-end
+expect a_float, to:     eq(another)
+                within: delta
+expect a_value, to_not: eq(another)
+                within: delta
 ```
 
 ## <a name="comparisons"></a> Comparisons
