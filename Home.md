@@ -1,11 +1,11 @@
 # Built in matchers
 
 * [Equivalence:](#equivalence) 'eq' matcher
-* [Comparisons: 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than' matchers](#comparisons)
-* [Collection membership: 'include' matcher](#include)
-* [Collection size: 'be_empty', 'have_items' matchers](#size)
-* [Regex: 'match' matcher](#match)
-* [Expecting errors: 'raise_error' matcher](#error)
+* [Comparisons:](#comparisons) 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than' matchers
+* [Collection membership:](#include) 'include' matcher
+* [Collection size:](#size) 'be_empty', 'have_items' matchers
+* [Regex:](#match) 'match' matcher
+* [Expecting errors:](#error) 'raise_error' matcher
 
 ## <a name="equivalence"></a> Equivalence
 ```elixir
