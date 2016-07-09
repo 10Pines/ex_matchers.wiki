@@ -1,5 +1,9 @@
-Complete list of matchers:
+# Built in matchers
 
-* String
-* Map
+* Equivalence: 'eq' matcher
+* Comparisons: 'be_greater_than', 'be_greater_or_equal_than', 'be_less_than', 'be_less_or_equal_than' matchers
+* Collection membership: 'include' matcher
+* Collection size: 'be_empty', 'have_items' matchers
+* Regex: 'match' matcher
+* Expecting errors: 'raise_error' matcher
 
