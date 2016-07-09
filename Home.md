@@ -57,5 +57,30 @@ expect a_map, to_not: include(key)
 ```
 
 ## <a name="size"></a> Collection size
+```elixir
+expect a_collection, to:     be_empty
+expect a_collection, to_not: be_empty
+```
+```elixir
+expect a_collection, to:     have_items(number)
+expect a_collection, to_not: have_items(number)
+```
+```elixir
+expect a_string, to:     be_empty
+expect a_string, to_not: be_empty
+```
+```elixir
+expect a_string, to:     have_items(number)
+expect a_string, to_not: have_items(number)
+```
 ## <a name="match"></a> Regex
+```elixir
+expect a_string, to:     match(regex)
+expect a_string, to_not: match(regex)
+```
 ## <a name="error"></a> Expecting errors
+```elixir
+expect a_function, to:   raise_error(an_error)
+expect a_function, to:   raise_error(an_error)
+                   with: a_message
+```
