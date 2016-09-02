@@ -9,8 +9,8 @@
 
 ## <a name="equivalence"></a> Equivalence
 ```elixir
-expect a_value, to:     eq(another)
-expect a_value, to_not: eq(another)
+expect any_type, to:     eq(another)
+expect any_type, to_not: eq(another)
 ```
 ```elixir
 expect a_float, to:     eq(another)
@@ -28,6 +28,10 @@ expect a_list, to:     include(element)
 expect a_list, to_not: include(element)
 ```
 ```elixir
+expect a_range, to:     include(element)
+expect a_range, to_not: include(element)
+```
+```elixir
 expect a_map_or_tuple, to:     include(key)
 expect a_map_or_tuple, to_not: include(key)
 ```
@@ -40,16 +44,32 @@ expect a_map, to_not: include(key)
 
 ## <a name="size"></a> Collection size
 ```elixir
-expect a_collection, to:     be_empty
-expect a_collection, to_not: be_empty
-```
-```elixir
-expect a_collection, to:     have_items(number)
-expect a_collection, to_not: have_items(number)
-```
-```elixir
 expect a_string, to:     be_empty
 expect a_string, to_not: be_empty
+```
+```elixir
+expect a_map_or_tuple, to:     be_empty
+expect a_map_or_tuple, to_not: be_empty
+```
+```elixir
+expect a_list, to:     be_empty
+expect a_list, to_not: be_empty
+```
+```elixir
+expect a_range, to:     be_empty
+expect a_range, to_not: be_empty
+```
+```elixir
+expect a_list, to:     have_items(number)
+expect a_list, to_not: have_items(number)
+```
+```elixir
+expect a_range, to:     have_items(number)
+expect a_range, to_not: have_items(number)
+```
+```elixir
+expect a_map_or_tuple, to:     have_items(number)
+expect a_map_or_tuple, to_not: have_items(number)
 ```
 ```elixir
 expect a_string, to:     have_items(number)
@@ -89,6 +109,22 @@ expect a_string, to:     start_with(another)
 expect a_string, to_not: start_with(another)
 ```
 ```elixir
+expect a_list, to:     start_with(another)
+expect a_list, to_not: start_with(another)
+```
+```elixir
+expect a_range, to:     start_with(another)
+expect a_range, to_not: start_with(another)
+```
+```elixir
 expect a_string, to:     end_with(another)
 expect a_string, to_not: end_with(another)
+```
+```elixir
+expect a_list, to:     end_with(another)
+expect a_list, to_not: end_with(another)
+```
+```elixir
+expect a_range, to:     end_with(another)
+expect a_range, to_not: end_with(another)
 ```
