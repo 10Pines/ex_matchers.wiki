@@ -44,20 +44,20 @@ expect a_map, to_not: include(key)
 
 ## <a name="size"></a> Collection size
 ```elixir
-expect a_string, to:     be_empty
-expect a_string, to_not: be_empty
+expect a_string, to:     be_empty()
+expect a_string, to_not: be_empty()
 ```
 ```elixir
-expect a_map_or_tuple, to:     be_empty
-expect a_map_or_tuple, to_not: be_empty
+expect a_map_or_tuple, to:     be_empty()
+expect a_map_or_tuple, to_not: be_empty()
 ```
 ```elixir
-expect a_list, to:     be_empty
-expect a_list, to_not: be_empty
+expect a_list, to:     be_empty()
+expect a_list, to_not: be_empty()
 ```
 ```elixir
-expect a_range, to:     be_empty
-expect a_range, to_not: be_empty
+expect a_range, to:     be_empty()
+expect a_range, to_not: be_empty()
 ```
 ```elixir
 expect a_list, to:     have_items(number)
